@@ -90,7 +90,8 @@ int main() {
 
 
 ## Output:
-<img width="1570" height="849" alt="image" src="https://github.com/user-attachments/assets/50482bc9-08c1-42f4-8ed3-bdded76dfcba" />
+<img width="736" height="354" alt="image" src="https://github.com/user-attachments/assets/c2d5c4a3-cab0-47bf-94f1-c8aa90b38b8d" />
+
 
 
 
